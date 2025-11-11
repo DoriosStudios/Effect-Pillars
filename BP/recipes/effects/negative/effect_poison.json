@@ -1,0 +1,48 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_poison"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "BDB",
+            "GAG",
+            "SPS"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:chicken"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "S": {
+                "item": "minecraft:fermented_spider_eye"
+            },
+            "A": {
+                "item": "minecraft:potion",
+                "data": 27
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_poison"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

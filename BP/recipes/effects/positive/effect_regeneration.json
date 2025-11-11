@@ -1,0 +1,51 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_regeneration"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "BDT",
+            "GAG",
+            "SPS"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:golden_apple"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "S": {
+                "item": "minecraft:ghast_tear"
+            },
+            "A": {
+                "item": "minecraft:potion",
+                "data": 30
+            },
+            "T": {
+                "item": "minecraft:glistering_melon_slice"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_regeneration"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

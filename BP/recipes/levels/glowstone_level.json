@@ -1,0 +1,47 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:glowstone_level"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "BGB",
+            "DRD",
+            "BGB"
+        ],
+        "key": {
+            "B": {
+                "item": "effect_pillars:base"
+            },
+            "R": {
+                "item": "effect_pillars:redstone_level"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glowstone"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:glowstone_level"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "effect_pillars:redstone_level"
+            },
+            {
+                "item": "minecraft:diamond"
+            },
+            {
+                "item": "minecraft:glowstone"
+            }
+        ]
+    }
+}

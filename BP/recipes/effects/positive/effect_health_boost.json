@@ -1,0 +1,51 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_health_boost"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "ODB",
+            "GAG",
+            "SPS"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:totem_of_undying"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "S": {
+                "item": "minecraft:golden_apple"
+            },
+            "A": {
+                "item": "minecraft:potion",
+                "data": 22
+            },
+            "O": {
+                "item": "minecraft:campfire"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_health_boost"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

@@ -1,0 +1,133 @@
+{
+	"format_version": [
+		1,
+		1,
+		0
+	],
+	"effect_pillars:base": {
+		"sound": "stone",
+		"textures": "effect_pillars_base"
+	},
+	"effect_pillars:redstone_level": {
+		"textures": {
+			"up": "effect_pillars_level_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_redstone_level"
+		}
+	},
+	"effect_pillars:glowstone_level": {
+		"textures": {
+			"up": "effect_pillars_level_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_glowstone_level"
+		}
+	},
+	"effect_pillars:amethyst_level": {
+		"textures": {
+			"up": "effect_pillars_level_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_amethyst_level"
+		}
+	},
+	"effect_pillars:iron_range": {
+		"textures": {
+			"up": "effect_pillars_iron_range_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_iron_range"
+		}
+	},
+	"effect_pillars:gold_range": {
+		"textures": {
+			"up": "effect_pillars_gold_range_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_gold_range"
+		}
+	},
+	"effect_pillars:diamond_range": {
+		"textures": {
+			"up": "effect_pillars_diamond_range_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_diamond_range"
+		}
+	},
+	"effect_pillars:netherite_range": {
+		"textures": {
+			"up": "effect_pillars_netherite_range_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_netherite_range"
+		}
+	},
+	"effect_pillars:nether_star_range": {
+		"textures": {
+			"up": "effect_pillars_nether_star_range_top",
+			"down": "effect_pillars_base",
+			"side": "effect_pillars_nether_star_range"
+		}
+	},
+	"effect_pillars:effect_damage_area": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_poison": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_slowness": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_weakness": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_wither": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_absorption": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_conduit_power": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_fire_resistance": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_haste": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_health_boost": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_invisibility": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_jump_boost": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_levitation": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_night_vision": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_regeneration": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_resistance": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_saturation": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_slow_falling": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_speed": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_strength": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_village_hero": {
+		"sound": "glass"
+	},
+	"effect_pillars:effect_water_breathing": {
+		"sound": "glass"
+	}
+}

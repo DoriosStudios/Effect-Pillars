@@ -1,0 +1,22 @@
+{
+	"format_version": "1.12",
+	"minecraft:recipe_shapeless": {
+		"description": {
+			"identifier": "effect_pillars:effect_pillars_book"
+		},
+		"tags": [
+			"crafting_table"
+		],
+		"ingredients": [
+			{
+				"item": "paper"
+			},
+			{
+				"item": "effect_pillars:base"
+			}
+		],
+		"result": {
+			"item": "effect_pillars:effect_pillars_book_0"
+		}
+	}
+}

@@ -1,0 +1,51 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_fire_resistance"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "ODB",
+            "GAG",
+            "SPS"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:lava_bucket"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "S": {
+                "item": "minecraft:magma_cream"
+            },
+            "A": {
+                "item": "minecraft:potion",
+                "data": 13
+            },
+            "O": {
+                "item": "minecraft:fire_charge"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_fire_resistance"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

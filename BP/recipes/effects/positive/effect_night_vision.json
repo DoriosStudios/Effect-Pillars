@@ -1,0 +1,45 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_night_vision"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SDS",
+            "GNG",
+            "SPS"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:spider_eye"
+            },
+            "D": {
+                "item": "minecraft:ender_eye"
+            },
+            "G": {
+                "item": "minecraft:golden_carrot"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "N": {
+                "item": "minecraft:potion",
+                "data": 6
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_night_vision"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

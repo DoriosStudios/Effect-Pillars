@@ -1,0 +1,47 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_levitation"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SDS",
+            "GMG",
+            "WBW"
+        ],
+        "key": {
+            "W": {
+                "item": "minecraft:wind_charge"
+            },
+            "B": {
+                "item": "effect_pillars:base"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "S": {
+                "item": "minecraft:shulker_shell"
+            },
+            "M": {
+                "item": "minecraft:phantom_membrane"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_levitation"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

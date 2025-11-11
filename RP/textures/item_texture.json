@@ -1,0 +1,9 @@
+{
+	"resource_pack_name": "Effect Pillars",
+	"texture_name": "atlas.items",
+	"texture_data": {
+		"effect_pillars_effect_pillars_book": {
+			"textures": "textures/items/wiki_book"
+		}
+	}
+}

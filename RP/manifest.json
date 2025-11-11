@@ -1,0 +1,45 @@
+{
+	"format_version": 2,
+	"metadata": {
+		"product_type": "addon",
+		"authors": [
+			"Dorios Studios"
+		]
+	},
+	"header": {
+		"name": "§9Effect Pillars",
+		"description": "v2.2 §6Dorios Studios",
+		"min_engine_version": [
+			1,
+			20,
+			80
+		],
+		"uuid": "272b093c-83c2-43b4-af63-7b1f9bf59a6c",
+		"version": [
+			1,
+			0,
+			0
+		]
+	},
+	"modules": [
+		{
+			"type": "resources",
+			"uuid": "f4ace37e-7575-4ac1-9b2a-a3869f3a57bd",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	],
+	"dependencies": [
+		{
+			"uuid": "6d65b57c-fc3e-4465-8ded-39503f66b638",
+			"version": [
+				1,
+				0,
+				0
+			]
+		}
+	]
+}

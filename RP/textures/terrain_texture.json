@@ -1,0 +1,122 @@
+{
+	"num_mip_levels": 4,
+	"padding": 8,
+	"resource_pack_name": "Effect Pillars",
+	"texture_name": "atlas.terrain",
+	"texture_data": {
+		"effect_pillars_base": {
+			"textures": "textures/blocks/base"
+		},
+		"effect_pillars_effect_off": {
+			"textures": "textures/blocks/effects/effect_off"
+		},
+		"effect_pillars_level_top": {
+			"textures": "textures/blocks/levels/level_top"
+		},
+		"effect_pillars_redstone_level": {
+			"textures": "textures/blocks/levels/redstone_level"
+		},
+		"effect_pillars_glowstone_level": {
+			"textures": "textures/blocks/levels/glowstone_level"
+		},
+		"effect_pillars_amethyst_level": {
+			"textures": "textures/blocks/levels/amethyst_level"
+		},
+		"effect_pillars_iron_range": {
+			"textures": "textures/blocks/ranges/iron_range"
+		},
+		"effect_pillars_iron_range_top": {
+			"textures": "textures/blocks/ranges/iron_range_top"
+		},
+		"effect_pillars_gold_range": {
+			"textures": "textures/blocks/ranges/gold_range"
+		},
+		"effect_pillars_gold_range_top": {
+			"textures": "textures/blocks/ranges/gold_range_top"
+		},
+		"effect_pillars_diamond_range": {
+			"textures": "textures/blocks/ranges/diamond_range"
+		},
+		"effect_pillars_diamond_range_top": {
+			"textures": "textures/blocks/ranges/diamond_range_top"
+		},
+		"effect_pillars_netherite_range": {
+			"textures": "textures/blocks/ranges/netherite_range"
+		},
+		"effect_pillars_netherite_range_top": {
+			"textures": "textures/blocks/ranges/netherite_range_top"
+		},
+		"effect_pillars_nether_star_range": {
+			"textures": "textures/blocks/ranges/nether_star_range"
+		},
+		"effect_pillars_nether_star_range_top": {
+			"textures": "textures/blocks/ranges/nether_star_range_top"
+		},
+		"effect_pillars_effect_absorption": {
+			"textures": "textures/blocks/effects/positive/effect_absorption"
+		},
+		"effect_pillars_effect_conduit_power": {
+			"textures": "textures/blocks/effects/positive/effect_conduit_power"
+		},
+		"effect_pillars_effect_fire_resistance": {
+			"textures": "textures/blocks/effects/positive/effect_fire_resistance"
+		},
+		"effect_pillars_effect_haste": {
+			"textures": "textures/blocks/effects/positive/effect_haste"
+		},
+		"effect_pillars_effect_health_boost": {
+			"textures": "textures/blocks/effects/positive/effect_health_boost"
+		},
+		"effect_pillars_effect_invisibility": {
+			"textures": "textures/blocks/effects/positive/effect_invisibility"
+		},
+		"effect_pillars_effect_jump_boost": {
+			"textures": "textures/blocks/effects/positive/effect_jump_boost"
+		},
+		"effect_pillars_effect_levitation": {
+			"textures": "textures/blocks/effects/positive/effect_levitation"
+		},
+		"effect_pillars_effect_night_vision": {
+			"textures": "textures/blocks/effects/positive/effect_night_vision"
+		},
+		"effect_pillars_effect_regeneration": {
+			"textures": "textures/blocks/effects/positive/effect_regeneration"
+		},
+		"effect_pillars_effect_resistance": {
+			"textures": "textures/blocks/effects/positive/effect_resistance"
+		},
+		"effect_pillars_effect_saturation": {
+			"textures": "textures/blocks/effects/positive/effect_saturation"
+		},
+		"effect_pillars_effect_slow_falling": {
+			"textures": "textures/blocks/effects/positive/effect_slow_falling"
+		},
+		"effect_pillars_effect_speed": {
+			"textures": "textures/blocks/effects/positive/effect_speed"
+		},
+		"effect_pillars_effect_strength": {
+			"textures": "textures/blocks/effects/positive/effect_strength"
+		},
+		"effect_pillars_effect_village_hero": {
+			"textures": "textures/blocks/effects/positive/effect_village_hero"
+		},
+		"effect_pillars_effect_water_breathing": {
+			"textures": "textures/blocks/effects/positive/effect_water_breathing"
+		},
+		"effect_pillars_effect_damage_area": {
+			"textures": "textures/blocks/effects/negative/effect_area_damage"
+		},
+		"effect_pillars_effect_poison": {
+			"textures": "textures/blocks/effects/negative/effect_poison"
+		},
+		"effect_pillars_effect_slowness": {
+			"textures": "textures/blocks/effects/negative/effect_slowness"
+		},
+		"effect_pillars_effect_weakness": {
+			"textures": "textures/blocks/effects/negative/effect_weakness"
+		},
+		"effect_pillars_effect_wither": {
+			"textures": "textures/blocks/effects/negative/effect_wither"
+		}
+	}
+}

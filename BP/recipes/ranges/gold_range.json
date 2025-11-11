@@ -1,0 +1,59 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:gold_range"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "GLG",
+            "RIR",
+            "BOB"
+        ],
+        "key": {
+            "B": {
+                "item": "effect_pillars:base"
+            },
+            "I": {
+                "item": "effect_pillars:iron_range"
+            },
+            "O": {
+                "item": "minecraft:gold_block"
+            },
+            "L": {
+                "item": "minecraft:lightning_rod"
+            },
+            "R": {
+                "item": "minecraft:repeater"
+            },
+            "G": {
+                "item": "minecraft:gold_ingot"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:gold_range"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "effect_pillars:iron_range"
+            },
+            {
+                "item": "minecraft:gold_block"
+            },
+            {
+                "item": "minecraft:lightning_rod"
+            },
+            {
+                "item": "minecraft:repeater"
+            },
+            {
+                "item": "minecraft:gold_ingot"
+            }
+        ]
+    }
+}

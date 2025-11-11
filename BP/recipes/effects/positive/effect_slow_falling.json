@@ -1,0 +1,51 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_slow_falling"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "ODB",
+            "GAG",
+            "SPS"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:phantom_membrane"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "S": {
+                "item": "minecraft:shulker_shell"
+            },
+            "A": {
+                "item": "minecraft:potion",
+                "data": 41
+            },
+            "O": {
+                "item": "minecraft:feather"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_slow_falling"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

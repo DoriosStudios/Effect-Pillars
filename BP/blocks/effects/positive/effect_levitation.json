@@ -1,0 +1,69 @@
+{
+	"format_version": "1.20.80",
+	"minecraft:block": {
+		"description": {
+			"identifier": "effect_pillars:effect_levitation",
+			"menu_category": {
+				"category": "construction"
+			},
+			"states": {
+				"effect_pillars:effectType": [
+					0,
+					1
+				],
+				"effect_pillars:state": [
+					"on",
+					"off"
+				]
+			}
+		},
+		"permutations": [
+			{
+				"condition": "q.block_state('effect_pillars:state') == 'off'",
+				"components": {
+					"minecraft:material_instances": {
+						"*": {
+							"texture": "effect_pillars_effect_off"
+						}
+					}
+				}
+			}
+		],
+		"components": {
+			"minecraft:geometry": "geometry.effect",
+			"minecraft:material_instances": {
+				"*": {
+					"texture": "effect_pillars_effect_levitation",
+					"render_method": "alpha_test"
+				}
+			},
+			"minecraft:light_emission": 15,
+			"minecraft:custom_components": [
+				"effect_pillars:effect"
+			],
+			"minecraft:tick": {
+				"looping": true,
+				"interval_range": [
+					1,
+					1
+				]
+			},
+			"minecraft:placement_filter": {
+				"conditions": [
+					{
+						"block_filter": [
+							"effect_pillars:iron_range",
+							"effect_pillars:gold_range",
+							"effect_pillars:diamond_range",
+							"effect_pillars:netherite_range",
+							"effect_pillars:nether_star_range"
+						],
+						"allowed_faces": [
+							"up"
+						]
+					}
+				]
+			}
+		}
+	}
+}

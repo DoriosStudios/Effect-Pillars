@@ -1,0 +1,43 @@
+tile.effect_pillars:base.name=Base
+
+tile.effect_pillars:redstone_level.name=Redstone Upgrader
+tile.effect_pillars:glowstone_level.name=Glowstone Upgrader
+tile.effect_pillars:amethyst_level.name=Amethyst Upgrader
+
+tile.effect_pillars:iron_range.name=Iron Amplifier
+tile.effect_pillars:gold_range.name=Gold Amplifier
+tile.effect_pillars:diamond_range.name=Diamond Amplifier
+tile.effect_pillars:netherite_range.name=Netherite Amplifier
+tile.effect_pillars:nether_star_range.name=Nether Star Amplifier
+
+tile.effect_pillars:effect_positive.name=Positive Effect
+tile.effect_pillars:effect_absorption.name=Absortion Effect
+tile.effect_pillars:effect_conduit_power.name=Conduit Effect
+tile.effect_pillars:effect_fire_resistance.name=Fire Resistance Effect
+tile.effect_pillars:effect_haste.name=Haste Effect
+tile.effect_pillars:effect_health_boost.name=Health Boost Effect
+tile.effect_pillars:effect_invisibility.name=Invisibility Effect
+tile.effect_pillars:effect_jump_boost.name=Jump Boost Effect
+tile.effect_pillars:effect_levitation.name=Levitation Effect
+tile.effect_pillars:effect_night_vision.name=Night Vision Effect
+tile.effect_pillars:effect_regeneration.name=Regeneration Effect
+tile.effect_pillars:effect_resistance.name=Resistance Effect
+tile.effect_pillars:effect_saturation.name=Saturation Effect
+tile.effect_pillars:effect_slow_falling.name=Slow Falling Effect
+tile.effect_pillars:effect_speed.name=Speed Effect
+tile.effect_pillars:effect_strength.name=Strength Effect
+tile.effect_pillars:effect_village_hero.name=Village Effect
+tile.effect_pillars:effect_water_breathing.name=Water Breathing Effect
+
+tile.effect_pillars:effect_negative.name=Negative Effect
+tile.effect_pillars:effect_damage_area.name=Damage Area Effect
+tile.effect_pillars:effect_poison.name=Poison Effect
+tile.effect_pillars:effect_slowness.name=Slowness Effect
+tile.effect_pillars:effect_weakness.name=Weakness Effect
+tile.effect_pillars:effect_wither.name=Wither Effect
+
+item.effect_pillars:effect_pillars_book_0=Effect Pillars Book
+item.effect_pillars:effect_pillars_book_1=Effect Pillars Book
+item.effect_pillars:effect_pillars_book_2=Effect Pillars Book
+item.effect_pillars:effect_pillars_book_3=Effect Pillars Book
+item.effect_pillars:effect_pillars_book_4=Effect Pillars Book

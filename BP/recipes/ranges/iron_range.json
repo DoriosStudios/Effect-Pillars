@@ -1,0 +1,59 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:iron_range"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "ILI",
+            "RCR",
+            "BOB"
+        ],
+        "key": {
+            "B": {
+                "item": "effect_pillars:base"
+            },
+            "C": {
+                "item": "minecraft:comparator"
+            },
+            "O": {
+                "item": "minecraft:iron_block"
+            },
+            "L": {
+                "item": "minecraft:lightning_rod"
+            },
+            "R": {
+                "item": "minecraft:repeater"
+            },
+            "I": {
+                "item": "minecraft:iron_ingot"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:iron_range"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:comparator"
+            },
+            {
+                "item": "minecraft:iron_block"
+            },
+            {
+                "item": "minecraft:lightning_rod"
+            },
+            {
+                "item": "minecraft:repeater"
+            },
+            {
+                "item": "minecraft:iron_ingot"
+            }
+        ]
+    }
+}

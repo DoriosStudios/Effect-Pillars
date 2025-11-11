@@ -1,0 +1,41 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:base"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "DBD",
+            "BCB",
+            "DBD"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:blackstone"
+            },
+            "C": {
+                "item": "minecraft:coal_block"
+            },
+            "D": {
+                "item": "minecraft:cobbled_deepslate"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:base"
+        },
+        "unlock": [
+            {
+                "item": "minecraft:blackstone"
+            },
+            {
+                "item": "minecraft:coal_block"
+            },
+            {
+                "item": "minecraft:cobbled_deepslate"
+            }
+        ]
+    }
+}

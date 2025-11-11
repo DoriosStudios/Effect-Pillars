@@ -1,0 +1,61 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:nether_star_range"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SLS",
+            "RDR",
+            "BNB"
+        ],
+        "key": {
+            "B": {
+                "item": "effect_pillars:base"
+            },
+            "D": {
+                "item": "effect_pillars:netherite_range"
+            },
+            "N": {
+                "item": "minecraft:nether_star"
+            },
+            "L": {
+                "item": "minecraft:diamond_block"
+            },
+            "R": {
+                "item": "minecraft:repeater"
+            },
+            "S": {
+                "item": "minecraft:skull",
+                "data": 1
+            }
+        },
+        "result": {
+            "item": "effect_pillars:nether_star_range"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "effect_pillars:netherite_range"
+            },
+            {
+                "item": "minecraft:nether_star"
+            },
+            {
+                "item": "minecraft:diamond_block"
+            },
+            {
+                "item": "minecraft:repeater"
+            },
+            {
+                "item": "minecraft:skull",
+                "data": 1
+            }
+        ]
+    }
+}

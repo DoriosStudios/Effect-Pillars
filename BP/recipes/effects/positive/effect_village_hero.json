@@ -1,0 +1,48 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_village_hero"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "BDB",
+            "GAG",
+            "SPS"
+        ],
+        "key": {
+            "B": {
+                "item": "minecraft:ominous_bottle",
+                "data": 1
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "S": {
+                "item": "minecraft:emerald_block"
+            },
+            "A": {
+                "item": "minecraft:bell"
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_village_hero"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

@@ -1,0 +1,51 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_water_breathing"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "SDC",
+            "DND",
+            "LPF"
+        ],
+        "key": {
+            "S": {
+                "item": "minecraft:salmon"
+            },
+            "C": {
+                "item": "minecraft:cod"
+            },
+            "F": {
+                "item": "minecraft:pufferfish"
+            },
+            "L": {
+                "item": "minecraft:tropical_fish"
+            },
+            "D": {
+                "item": "minecraft:water_bucket"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "N": {
+                "item": "minecraft:potion",
+                "data": 20
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_water_breathing"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}

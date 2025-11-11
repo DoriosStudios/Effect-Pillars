@@ -1,0 +1,48 @@
+{
+    "format_version": "1.20.80",
+    "minecraft:recipe_shaped": {
+        "description": {
+            "identifier": "effect_pillars:effect_weakness"
+        },
+        "tags": [
+            "crafting_table"
+        ],
+        "pattern": [
+            "FDF",
+            "GWG",
+            "BPB"
+        ],
+        "key": {
+            "F": {
+                "item": "minecraft:fermented_spider_eye"
+            },
+            "D": {
+                "item": "minecraft:diamond"
+            },
+            "G": {
+                "item": "minecraft:glass"
+            },
+            "P": {
+                "item": "effect_pillars:base"
+            },
+            "B": {
+                "item": "minecraft:bone"
+            },
+            "W": {
+                "item": "minecraft:potion",
+                "data": 35
+            }
+        },
+        "result": {
+            "item": "effect_pillars:effect_weakness"
+        },
+        "unlock": [
+            {
+                "item": "effect_pillars:base"
+            },
+            {
+                "item": "minecraft:brewing_stand"
+            }
+        ]
+    }
+}
