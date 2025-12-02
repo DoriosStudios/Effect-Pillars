@@ -60,7 +60,7 @@ world.beforeEvents.worldInitialize.subscribe(eventData => {
                 }
             }
 
-            let effect = block.typeId.slice(11)
+            let effect = block.typeId.split('effect_')[2]
             let type = block.permutation.getState('effect_pillars:effectType')
 
             if (effect != undefined && range != undefined && level != undefined) {
