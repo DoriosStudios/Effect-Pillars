@@ -1,0 +1,23 @@
+{
+  "blocks": [
+    {
+      "name": "amethyst_level",
+      "model": "../../BP/blocks/levels/amethyst_level.json",
+      "resource_pack": "../../RP",
+      "position": [0, 0, 0]
+    },
+    {
+      "name": "nether_star_range",
+      "model": "../../BP/blocks/ranges/nether_star_range.json",
+      "resource_pack": "../../RP",
+      "position": [0, 1, 0]
+    },
+    {
+      "name": "effect_regeneration",
+      "model": "../../RP/models/blocks/effect.geo.json",
+      "geometry": "geometry.effect",
+      "textures": "../../RP/textures/blocks/effects/positive/effect_regeneration.png",
+      "position": [0, 2, 0]
+    }
+  ]
+}
