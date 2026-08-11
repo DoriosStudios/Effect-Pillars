@@ -1,0 +1,15 @@
+{
+  "private": true,
+  "scripts": {
+    "check": "npm run check:types && npm run check:content",
+    "check:types": "tsc -p jsconfig.json",
+    "check:content": "node tools/validate-content.mjs",
+    "bundle": "esbuild BP/scripts/main.js --outfile=artifacts/scripts/main.js --bundle --format=esm --target=es2020 --external:@minecraft/server"
+  },
+  "devDependencies": {
+    "@minecraft/server": "2.9.0",
+    "@minecraft/vanilla-data": "1.26.40",
+    "esbuild": "0.28.2",
+    "typescript": "7.0.2"
+  }
+}

@@ -8,16 +8,16 @@
 	},
 	"header": {
 		"name": "§9Effect Pillars",
-		"description": "v2.3 §6Dorios Studios",
+		"description": "v2.3.0 §6Dorios Studios",
 		"min_engine_version": [
 			1,
-			20,
-			80
+			26,
+			40
 		],
 		"uuid": "272b093c-83c2-43b4-af63-7b1f9bf59a6c",
 		"version": [
-			1,
-			0,
+			2,
+			3,
 			0
 		]
 	},
@@ -36,8 +36,8 @@
 		{
 			"uuid": "6d65b57c-fc3e-4465-8ded-39503f66b638",
 			"version": [
-				1,
-				0,
+				2,
+				3,
 				0
 			]
 		}

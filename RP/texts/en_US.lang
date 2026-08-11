@@ -11,7 +11,7 @@ tile.effect_pillars:netherite_range.name=Netherite Amplifier
 tile.effect_pillars:nether_star_range.name=Nether Star Amplifier
 
 tile.effect_pillars:effect_positive.name=Positive Effect
-tile.effect_pillars:effect_absorption.name=Absortion Effect
+tile.effect_pillars:effect_absorption.name=Absorption Effect
 tile.effect_pillars:effect_conduit_power.name=Conduit Effect
 tile.effect_pillars:effect_fire_resistance.name=Fire Resistance Effect
 tile.effect_pillars:effect_haste.name=Haste Effect

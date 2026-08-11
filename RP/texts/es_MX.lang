@@ -1,0 +1,43 @@
+tile.effect_pillars:base.name=Base
+
+tile.effect_pillars:redstone_level.name=Mejorador de redstone
+tile.effect_pillars:glowstone_level.name=Mejorador de piedra luminosa
+tile.effect_pillars:amethyst_level.name=Mejorador de amatista
+
+tile.effect_pillars:iron_range.name=Amplificador de hierro
+tile.effect_pillars:gold_range.name=Amplificador de oro
+tile.effect_pillars:diamond_range.name=Amplificador de diamante
+tile.effect_pillars:netherite_range.name=Amplificador de netherita
+tile.effect_pillars:nether_star_range.name=Amplificador de estrella del Nether
+
+tile.effect_pillars:effect_positive.name=Efecto positivo
+tile.effect_pillars:effect_absorption.name=Efecto de absorción
+tile.effect_pillars:effect_conduit_power.name=Efecto de poder del conducto
+tile.effect_pillars:effect_fire_resistance.name=Efecto de resistencia al fuego
+tile.effect_pillars:effect_haste.name=Efecto de prisa
+tile.effect_pillars:effect_health_boost.name=Efecto de salud extra
+tile.effect_pillars:effect_invisibility.name=Efecto de invisibilidad
+tile.effect_pillars:effect_jump_boost.name=Efecto de salto mejorado
+tile.effect_pillars:effect_levitation.name=Efecto de levitación
+tile.effect_pillars:effect_night_vision.name=Efecto de visión nocturna
+tile.effect_pillars:effect_regeneration.name=Efecto de regeneración
+tile.effect_pillars:effect_resistance.name=Efecto de resistencia
+tile.effect_pillars:effect_saturation.name=Efecto de saturación
+tile.effect_pillars:effect_slow_falling.name=Efecto de caída lenta
+tile.effect_pillars:effect_speed.name=Efecto de velocidad
+tile.effect_pillars:effect_strength.name=Efecto de fuerza
+tile.effect_pillars:effect_village_hero.name=Efecto de héroe de la aldea
+tile.effect_pillars:effect_water_breathing.name=Efecto de respiración acuática
+
+tile.effect_pillars:effect_negative.name=Efecto negativo
+tile.effect_pillars:effect_damage_area.name=Efecto de daño de área
+tile.effect_pillars:effect_poison.name=Efecto de veneno
+tile.effect_pillars:effect_slowness.name=Efecto de lentitud
+tile.effect_pillars:effect_weakness.name=Efecto de debilidad
+tile.effect_pillars:effect_wither.name=Efecto de Wither
+
+item.effect_pillars:effect_pillars_book_0=Libro de Pilares de Efectos
+item.effect_pillars:effect_pillars_book_1=Libro de Pilares de Efectos
+item.effect_pillars:effect_pillars_book_2=Libro de Pilares de Efectos
+item.effect_pillars:effect_pillars_book_3=Libro de Pilares de Efectos
+item.effect_pillars:effect_pillars_book_4=Libro de Pilares de Efectos

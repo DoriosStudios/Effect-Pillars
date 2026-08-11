@@ -1,112 +1,161 @@
-import { world } from '@minecraft/server'
+// @ts-check
 
-const levels = [
-    'effect_pillars:redstone_level',
-    'effect_pillars:glowstone_level',
-    'effect_pillars:amethyst_level'
-]
+import { system } from '@minecraft/server'
 
-const ranges = [
-    'effect_pillars:iron_range',
-    'effect_pillars:gold_range',
-    'effect_pillars:diamond_range',
-    'effect_pillars:netherite_range',
-    'effect_pillars:nether_star_range'
-]
+const EFFECT_COMPONENT = 'effect_pillars:effect'
+const EFFECT_DURATION_TICKS = 11 * 20
+const LEVITATION_DURATION_TICKS = 2 * 20
+/** @type {any} Custom block states are not part of the vanilla BlockStateSuperset. */
+const PILLAR_STATE = 'effect_pillars:state'
 
-function turnOn(location) {
-    world.playSound("beacon.activate", location, { pitch: Math.E })
+const TARGET = Object.freeze({
+    PLAYERS: 'players',
+    MONSTERS: 'monsters',
+    SNEAKING_PLAYERS: 'sneaking_players',
+    DAMAGE_MONSTERS: 'damage_monsters'
+})
+
+/**
+ * @typedef {{ effectId: string, target: 'players' | 'monsters' | 'sneaking_players' } | { target: 'damage_monsters' }} PillarEffect
+ */
+
+/** @type {Readonly<Record<string, PillarEffect>>} */
+const EFFECT_BY_BLOCK = Object.freeze({
+    'effect_pillars:effect_absorption': { effectId: 'minecraft:absorption', target: TARGET.PLAYERS },
+    'effect_pillars:effect_conduit_power': { effectId: 'minecraft:conduit_power', target: TARGET.PLAYERS },
+    'effect_pillars:effect_fire_resistance': { effectId: 'minecraft:fire_resistance', target: TARGET.PLAYERS },
+    'effect_pillars:effect_haste': { effectId: 'minecraft:haste', target: TARGET.PLAYERS },
+    'effect_pillars:effect_health_boost': { effectId: 'minecraft:health_boost', target: TARGET.PLAYERS },
+    'effect_pillars:effect_invisibility': { effectId: 'minecraft:invisibility', target: TARGET.PLAYERS },
+    'effect_pillars:effect_jump_boost': { effectId: 'minecraft:jump_boost', target: TARGET.PLAYERS },
+    'effect_pillars:effect_levitation': { effectId: 'minecraft:levitation', target: TARGET.SNEAKING_PLAYERS },
+    'effect_pillars:effect_night_vision': { effectId: 'minecraft:night_vision', target: TARGET.PLAYERS },
+    'effect_pillars:effect_regeneration': { effectId: 'minecraft:regeneration', target: TARGET.PLAYERS },
+    'effect_pillars:effect_resistance': { effectId: 'minecraft:resistance', target: TARGET.PLAYERS },
+    'effect_pillars:effect_saturation': { effectId: 'minecraft:saturation', target: TARGET.PLAYERS },
+    'effect_pillars:effect_slow_falling': { effectId: 'minecraft:slow_falling', target: TARGET.PLAYERS },
+    'effect_pillars:effect_speed': { effectId: 'minecraft:speed', target: TARGET.PLAYERS },
+    'effect_pillars:effect_strength': { effectId: 'minecraft:strength', target: TARGET.PLAYERS },
+    'effect_pillars:effect_village_hero': { effectId: 'minecraft:village_hero', target: TARGET.PLAYERS },
+    'effect_pillars:effect_water_breathing': { effectId: 'minecraft:water_breathing', target: TARGET.PLAYERS },
+    'effect_pillars:effect_poison': { effectId: 'minecraft:poison', target: TARGET.MONSTERS },
+    'effect_pillars:effect_slowness': { effectId: 'minecraft:slowness', target: TARGET.MONSTERS },
+    'effect_pillars:effect_weakness': { effectId: 'minecraft:weakness', target: TARGET.MONSTERS },
+    'effect_pillars:effect_wither': { effectId: 'minecraft:wither', target: TARGET.MONSTERS },
+    'effect_pillars:effect_damage_area': { target: TARGET.DAMAGE_MONSTERS }
+})
+
+/** @type {Readonly<Record<string, number>>} */
+const RANGE_BY_BLOCK = Object.freeze({
+    'effect_pillars:iron_range': 25,
+    'effect_pillars:gold_range': 50,
+    'effect_pillars:diamond_range': 75,
+    'effect_pillars:netherite_range': 100,
+    'effect_pillars:nether_star_range': 250
+})
+
+/** @type {Readonly<Record<string, number>>} */
+const AMPLIFIER_BY_BLOCK = Object.freeze({
+    'effect_pillars:redstone_level': 0,
+    'effect_pillars:glowstone_level': 1,
+    'effect_pillars:amethyst_level': 2
+})
+
+/** @param {import('@minecraft/server').BlockEvent} event */
+function playActivationSound(event) {
+    event.dimension.playSound('beacon.activate', event.block.location, { pitch: Math.E })
 }
 
-function turnOff(location) {
-    world.playSound("beacon.activate", location, { pitch: Math.PI })
+/** @param {import('@minecraft/server').BlockEvent} event */
+function playDeactivationSound(event) {
+    event.dimension.playSound('beacon.deactivate', event.block.location, { pitch: Math.PI })
 }
 
-world.beforeEvents.worldInitialize.subscribe(eventData => {
-    eventData.blockComponentRegistry.registerCustomComponent('effect_pillars:effect', {
-        onPlayerDestroy(e) {
-            const { block } = e
-            const location = block.location
-            turnOff(location)
+/**
+ * @param {import('@minecraft/server').Entity[]} entities
+ * @param {string} effectId
+ * @param {number} duration
+ * @param {number} amplifier
+ */
+function applyEffect(entities, effectId, duration, amplifier) {
+    for (const entity of entities) {
+        entity.addEffect(effectId, duration, { amplifier, showParticles: false })
+    }
+}
+
+system.beforeEvents.startup.subscribe(({ blockComponentRegistry }) => {
+    blockComponentRegistry.registerCustomComponent(EFFECT_COMPONENT, {
+        onPlayerBreak(event) {
+            playDeactivationSound(event)
         },
-        onPlace(e) {
-            const { block } = e
-            const location = block.location
-            turnOn(location)
+
+        onPlace(event) {
+            playActivationSound(event)
         },
-        onTick(e) {
-            const { block } = e
 
-            let condition = block.permutation.getState('effect_pillars:state')
-            if (condition == 'off') return;
+        onTick({ block }) {
+            if (block.permutation.getState(PILLAR_STATE) === 'off') return
 
-            let { x, y, z } = block.location
+            const effect = EFFECT_BY_BLOCK[block.typeId]
+            if (effect === undefined) return
 
-            let range = undefined
-            let level = undefined
+            const rangeBlock = block.below()
+            if (rangeBlock === undefined) return
 
-            for (let i = 0; i < ranges.length; i++) {
-                if (block.below().typeId == ranges[i]) {
-                    let n = i + 1
-                    range = 25 * n
-                }
-            }
+            const range = RANGE_BY_BLOCK[rangeBlock.typeId]
+            if (range === undefined) return
 
-            range = (range > 100) ? 250 : range
+            const levelBlock = rangeBlock.below()
+            if (levelBlock === undefined) return
 
-            for (let i = 0; i < levels.length; i++) {
-                if (block.below().below().typeId == levels[i]) {
-                    level = i
-                }
-            }
+            const amplifier = AMPLIFIER_BY_BLOCK[levelBlock.typeId]
+            if (amplifier === undefined) return
 
-            let effect = block.typeId.split('effect_')[2]
-            let type = block.permutation.getState('effect_pillars:effectType')
+            const query = { location: block.location, maxDistance: range }
 
-            if (effect != undefined && range != undefined && level != undefined) {
-                switch (effect) {
-                    //When there's no beacon it breaks
-                    case 'ir':
-                        break
-                    case 'levitation':
-                        let player = block.dimension.getEntities({ location: block.location, type: 'player', maxDistance: range })
-                        if (player != undefined) {
-                            for (let i = 0; i < player.length; i++) {
-                                if (player[i].isSneaking) {
-                                    player[i].runCommand(`effect "${player[i].nameTag}" levitation 2 ${level} true`)
-                                }
-                            }
-                        }
-                        break
-                    case 'damage_area':
-                        let monster = block.dimension.getEntities({ location: block.location, maxDistance: range, families: ["monster"] })
-                        if (monster != undefined) {
-                            for (let i = 0; i < monster.length; i++) {
-                                monster[i].applyDamage(level + 1)
-                            }
-                        }
-                        break
-                    default:
-                        if (type == 0) {
-                            block.dimension.runCommand(`effect @a[r=${range}, x=${x}, y=${y}, z=${z}] ${effect} 11 ${level} true`)
-                        } else {
-                            block.dimension.runCommand(`effect @e[family=monster, r=${range}, x=${x}, y=${y}, z=${z}] ${effect} 11 ${level} true`)
-                        }
-                        break
-                }
+            switch (effect.target) {
+                case TARGET.PLAYERS:
+                    applyEffect(block.dimension.getPlayers(query), effect.effectId, EFFECT_DURATION_TICKS, amplifier)
+                    break
+
+                case TARGET.MONSTERS:
+                    applyEffect(
+                        block.dimension.getEntities({ ...query, families: ['monster'] }),
+                        effect.effectId,
+                        EFFECT_DURATION_TICKS,
+                        amplifier
+                    )
+                    break
+
+                case TARGET.SNEAKING_PLAYERS:
+                    applyEffect(
+                        block.dimension.getPlayers(query).filter(player => player.isSneaking),
+                        effect.effectId,
+                        LEVITATION_DURATION_TICKS,
+                        amplifier
+                    )
+                    break
+
+                case TARGET.DAMAGE_MONSTERS:
+                    for (const monster of block.dimension.getEntities({ ...query, families: ['monster'] })) {
+                        monster.applyDamage(amplifier + 1)
+                    }
+                    break
             }
         },
-        onPlayerInteract(e) {
-            const { block } = e
-            const isOn = block.permutation.getState('effect_pillars:state')
-            const location = block.location
-            const change = (isOn == 'on') ? 'off' : 'on'
-            if (change == 'on') {
-                turnOn(location)
+
+        onPlayerInteract(event) {
+            const { block } = event
+            const isOn = block.permutation.getState(PILLAR_STATE) === 'on'
+            const nextState = isOn ? 'off' : 'on'
+
+            if (isOn) {
+                playDeactivationSound(event)
             } else {
-                turnOff(location)
+                playActivationSound(event)
             }
-            block.setPermutation(block.permutation.withState('effect_pillars:state', change))
+
+            block.setPermutation(block.permutation.withState(PILLAR_STATE, nextState))
         }
     })
 })
