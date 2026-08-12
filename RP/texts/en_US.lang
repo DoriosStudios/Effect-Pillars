@@ -41,3 +41,10 @@ item.effect_pillars:effect_pillars_book_1=Effect Pillars Book
 item.effect_pillars:effect_pillars_book_2=Effect Pillars Book
 item.effect_pillars:effect_pillars_book_3=Effect Pillars Book
 item.effect_pillars:effect_pillars_book_4=Effect Pillars Book
+
+effect_pillars:itemGroup.name.pillar_bases=Pillar Bases
+effect_pillars:itemGroup.name.level_upgraders=Level Upgraders
+effect_pillars:itemGroup.name.range_amplifiers=Range Amplifiers
+effect_pillars:itemGroup.name.positive_effects=Positive Effects
+effect_pillars:itemGroup.name.negative_effects=Negative Effects
+effect_pillars:itemGroup.name.guide=Effect Pillars Guide

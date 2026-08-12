@@ -112,6 +112,55 @@ for (const path of bookFiles) {
     )
 }
 
+const visibleContent = new Map()
+for (const path of [...walk('BP/blocks'), ...bookFiles].filter(path => path.endsWith('.json'))) {
+    const content = json(path)
+    const definition = content['minecraft:block'] ?? content['minecraft:item']
+    const { identifier, menu_category: menuCategory } = definition.description
+    if (menuCategory?.category !== 'none') {
+        visibleContent.set(identifier, menuCategory.category)
+    }
+}
+
+const craftingCatalog = json('BP/item_catalog/crafting_item_catalog.json')[
+    'minecraft:crafting_items_catalog'
+]
+const catalogItems = []
+const catalogGroupNames = new Set()
+for (const category of craftingCatalog.categories) {
+    for (const group of category.groups) {
+        const { icon, name } = group.group_identifier
+        assert(visibleContent.has(icon), 'Catalog group icon is not visible content: ' + icon)
+        catalogGroupNames.add(name)
+
+        for (const identifier of group.items) {
+            assert(visibleContent.has(identifier), 'Catalog contains unknown or hidden content: ' + identifier)
+            assert(
+                visibleContent.get(identifier) === category.category_name,
+                identifier + ' is in the wrong catalog category: ' + category.category_name
+            )
+            catalogItems.push(identifier)
+        }
+    }
+}
+
+const uniqueCatalogItems = new Set(catalogItems)
+assert(uniqueCatalogItems.size === catalogItems.length, 'Crafting catalog contains duplicate items')
+assert(
+    uniqueCatalogItems.size === visibleContent.size,
+    'Crafting catalog must contain all ' + visibleContent.size + ' visible blocks and items'
+)
+for (const identifier of visibleContent.keys()) {
+    assert(uniqueCatalogItems.has(identifier), 'Crafting catalog is missing ' + identifier)
+}
+
+for (const language of ['en_US', 'es_ES', 'es_MX']) {
+    const translations = readFileSync(join(root, 'RP/texts/' + language + '.lang'), 'utf8')
+    for (const name of catalogGroupNames) {
+        assert(translations.includes(name + '='), language + ' is missing catalog group ' + name)
+    }
+}
+
 const scriptSource = walk('BP/scripts')
     .filter(path => path.endsWith('.js'))
     .map(path => readFileSync(join(root, path), 'utf8'))
@@ -123,5 +172,6 @@ for (const obsolete of ['worldInitialize', 'onPlayerDestroy', 'world.playSound',
 
 console.log(
     'Validated ' + effectBlockFiles.length + ' effect blocks, ' + bookFiles.length +
-    ' guide items, manifests, scripts, and all BP/RP JSON files.'
+    ' guide items, ' + catalogItems.length +
+    ' catalog entries, manifests, scripts, and all BP/RP JSON files.'
 )

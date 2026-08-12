@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.3.1
+
+### ADDED
+
+- Added a crafting item catalog that organizes the base, level upgraders, range amplifiers, positive effects, negative effects, and guide into localized menu groups.
+
 ## 2.3.0 - 2026-08-11
 
 ### CHANGED

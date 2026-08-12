@@ -1,0 +1,97 @@
+{
+  "format_version": "1.21.60",
+  "minecraft:crafting_items_catalog": {
+    "categories": [
+      {
+        "category_name": "construction",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "effect_pillars:base",
+              "name": "effect_pillars:itemGroup.name.pillar_bases"
+            },
+            "items": [
+              "effect_pillars:base"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "effect_pillars:amethyst_level",
+              "name": "effect_pillars:itemGroup.name.level_upgraders"
+            },
+            "items": [
+              "effect_pillars:redstone_level",
+              "effect_pillars:glowstone_level",
+              "effect_pillars:amethyst_level"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "effect_pillars:nether_star_range",
+              "name": "effect_pillars:itemGroup.name.range_amplifiers"
+            },
+            "items": [
+              "effect_pillars:iron_range",
+              "effect_pillars:gold_range",
+              "effect_pillars:diamond_range",
+              "effect_pillars:netherite_range",
+              "effect_pillars:nether_star_range"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "effect_pillars:effect_regeneration",
+              "name": "effect_pillars:itemGroup.name.positive_effects"
+            },
+            "items": [
+              "effect_pillars:effect_absorption",
+              "effect_pillars:effect_conduit_power",
+              "effect_pillars:effect_fire_resistance",
+              "effect_pillars:effect_haste",
+              "effect_pillars:effect_health_boost",
+              "effect_pillars:effect_invisibility",
+              "effect_pillars:effect_jump_boost",
+              "effect_pillars:effect_levitation",
+              "effect_pillars:effect_night_vision",
+              "effect_pillars:effect_regeneration",
+              "effect_pillars:effect_resistance",
+              "effect_pillars:effect_saturation",
+              "effect_pillars:effect_slow_falling",
+              "effect_pillars:effect_speed",
+              "effect_pillars:effect_strength",
+              "effect_pillars:effect_village_hero",
+              "effect_pillars:effect_water_breathing"
+            ]
+          },
+          {
+            "group_identifier": {
+              "icon": "effect_pillars:effect_wither",
+              "name": "effect_pillars:itemGroup.name.negative_effects"
+            },
+            "items": [
+              "effect_pillars:effect_damage_area",
+              "effect_pillars:effect_poison",
+              "effect_pillars:effect_slowness",
+              "effect_pillars:effect_weakness",
+              "effect_pillars:effect_wither"
+            ]
+          }
+        ]
+      },
+      {
+        "category_name": "equipment",
+        "groups": [
+          {
+            "group_identifier": {
+              "icon": "effect_pillars:effect_pillars_book_0",
+              "name": "effect_pillars:itemGroup.name.guide"
+            },
+            "items": [
+              "effect_pillars:effect_pillars_book_0"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
