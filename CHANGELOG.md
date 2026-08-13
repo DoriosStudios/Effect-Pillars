@@ -1,10 +1,15 @@
 # Changelog
 
-## 2.3.1
+## 2.3.1 - 2026-08-12
 
 ### ADDED
 
 - Added a crafting item catalog that organizes the base, level upgraders, range amplifiers, positive effects, negative effects, and guide into localized menu groups.
+
+### COMPATIBILITY
+
+- Added Achievements compatibility by identifying both packs as add-on content.
+- Added Vibrant Visuals compatibility through the resource pack's PBR capability.
 
 ## 2.3.0 - 2026-08-11
 

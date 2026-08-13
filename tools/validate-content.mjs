@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { MinecraftEffectTypes } from '@minecraft/vanilla-data'
 
 const root = process.cwd()
-const expectedPackVersion = [2, 3, 0]
+const expectedPackVersion = [2, 3, 1]
 const expectedModuleVersion = [1, 0, 0]
 const exceptionalTickIntervals = {
     'effect_pillars:effect_absorption': '500.500',
@@ -41,8 +41,21 @@ for (const path of [...walk('BP'), ...walk('RP')].filter(path => path.endsWith('
 const behaviorManifest = json('BP/manifest.json')
 const resourceManifest = json('RP/manifest.json')
 
-assert(sameVersion(behaviorManifest.header.version, expectedPackVersion), 'BP header version must be 2.3.0')
-assert(sameVersion(resourceManifest.header.version, expectedPackVersion), 'RP header version must be 2.3.0')
+assert(
+    behaviorManifest.metadata?.product_type === 'addon',
+    'BP metadata.product_type must be addon for Achievements compatibility'
+)
+assert(
+    resourceManifest.metadata?.product_type === 'addon',
+    'RP metadata.product_type must be addon for Achievements compatibility'
+)
+assert(
+    resourceManifest.capabilities?.includes('pbr'),
+    'RP must declare the pbr capability for Vibrant Visuals compatibility'
+)
+
+assert(sameVersion(behaviorManifest.header.version, expectedPackVersion), 'BP header version must be 2.3.1')
+assert(sameVersion(resourceManifest.header.version, expectedPackVersion), 'RP header version must be 2.3.1')
 assert(
     behaviorManifest.modules.every(module => sameVersion(module.version, expectedModuleVersion)),
     'BP module versions must remain 1.0.0'
@@ -67,11 +80,11 @@ const resourceBehaviorDependency = resourceManifest.dependencies.find(
 )
 assert(
     sameVersion(behaviorResourceDependency?.version, expectedPackVersion),
-    'BP dependency on RP must match 2.3.0'
+    'BP dependency on RP must match 2.3.1'
 )
 assert(
     sameVersion(resourceBehaviorDependency?.version, expectedPackVersion),
-    'RP dependency on BP must match 2.3.0'
+    'RP dependency on BP must match 2.3.1'
 )
 
 const effectBlockFiles = walk('BP/blocks/effects').filter(path => path.endsWith('.json'))
