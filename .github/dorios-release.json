@@ -1,0 +1,46 @@
+{
+  "$schema": "https://raw.githubusercontent.com/DoriosStudios/Dorios-Workflows/v1.0.2/releases/schemas/project.schema.json",
+  "schemaVersion": 1,
+  "project": {
+    "name": "Effect Pillars",
+    "slug": "pillars"
+  },
+  "release": {
+    "changelogPath": "CHANGELOG.md",
+    "defaultChannel": "stable",
+    "bedrockManifestPaths": [
+      "BP/manifest.json",
+      "RP/manifest.json"
+    ]
+  },
+  "build": {
+    "enabled": true,
+    "type": "regolith",
+    "developmentProfile": "buildDev",
+    "releaseProfile": "buildMinify",
+    "outputDirectory": "build",
+    "packDirectories": [
+      "Effect Pillars BP",
+      "Effect Pillars RP"
+    ]
+  },
+  "distribution": {
+    "github": true,
+    "curseforge": {
+      "enabled": true,
+      "projectId": 1089788,
+      "gameVersion": "26.30"
+    }
+  },
+  "links": {
+    "website": "https://doriosstudios.com/projects/pillars/",
+    "curseforge": "https://www.curseforge.com/minecraft-bedrock/addons/effect-pillars",
+    "mcpedl": "https://mcpedl.com/effect-pillars/"
+  },
+  "announcement": {
+    "enabled": true,
+    "color": "505030",
+    "imageUrl": "https://doriosstudios.com/img/addons/pillars/MCPEDL.png",
+    "automaticDelayMinutes": 60
+  }
+}
