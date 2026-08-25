@@ -1,3 +1,19 @@
+# Effect Pillars v2.3.2
+
+This maintenance update improves stability and performance across Effect Pillars.
+
+## RELEASE DATE
+
+_2026-08-24_
+
+## CHANGED
+
+- Made minor optimizations across the add-on.
+
+## FIXED
+
+- Fixed several bugs affecting the add-on.
+
 # Effect Pillars v2.3.1
 
 This update organizes Effect Pillars' crafting content and adds Achievements and Vibrant Visuals compatibility.

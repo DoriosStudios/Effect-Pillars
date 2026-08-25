@@ -3,7 +3,7 @@ import { join } from 'node:path'
 import { MinecraftEffectTypes } from '@minecraft/vanilla-data'
 
 const root = process.cwd()
-const expectedPackVersion = [2, 3, 1]
+const expectedPackVersion = [2, 3, 2]
 const expectedModuleVersion = [1, 0, 0]
 const exceptionalTickIntervals = {
     'effect_pillars:effect_absorption': '500.500',
@@ -54,8 +54,8 @@ assert(
     'RP must declare the pbr capability for Vibrant Visuals compatibility'
 )
 
-assert(sameVersion(behaviorManifest.header.version, expectedPackVersion), 'BP header version must be 2.3.1')
-assert(sameVersion(resourceManifest.header.version, expectedPackVersion), 'RP header version must be 2.3.1')
+assert(sameVersion(behaviorManifest.header.version, expectedPackVersion), 'BP header version must be 2.3.2')
+assert(sameVersion(resourceManifest.header.version, expectedPackVersion), 'RP header version must be 2.3.2')
 assert(
     behaviorManifest.modules.every(module => sameVersion(module.version, expectedModuleVersion)),
     'BP module versions must remain 1.0.0'
@@ -80,11 +80,11 @@ const resourceBehaviorDependency = resourceManifest.dependencies.find(
 )
 assert(
     sameVersion(behaviorResourceDependency?.version, expectedPackVersion),
-    'BP dependency on RP must match 2.3.1'
+    'BP dependency on RP must match 2.3.2'
 )
 assert(
     sameVersion(resourceBehaviorDependency?.version, expectedPackVersion),
-    'RP dependency on BP must match 2.3.1'
+    'RP dependency on BP must match 2.3.2'
 )
 
 const effectBlockFiles = walk('BP/blocks/effects').filter(path => path.endsWith('.json'))
